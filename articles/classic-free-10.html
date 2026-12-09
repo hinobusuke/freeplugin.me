@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f1115">
 <title>無料でもらえる定番プラグイン10選（常時無料のフリーウェア）｜freeplugin.me</title>
 <meta name="description" content="Vital、Surge XT、Valhalla Supermassiveなど、常時無料の定番プラグイン10本を用途別に紹介。">
 <style>
   :root{
+    color-scheme:dark;
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222c; --line:#2a2f3c;
     --text:#e8eaf0; --sub:#9aa3b2; --accent:#ffb020; --accent2:#4cc2ff;
     --danger:#ff5d5d; --ok:#3ddc84;
@@ -19,11 +21,11 @@
   header{border-bottom:1px solid var(--line);background:var(--panel)}
   .wrap{max-width:960px;margin:0 auto;padding:0 16px}
   .sitehead{padding:28px 0 20px}
-  .logo{font-size:30px;font-weight:800;letter-spacing:.5px}
+  .logo{margin:0;font-size:30px;font-weight:800;letter-spacing:.5px}
   .logo .me{color:var(--accent)}
   .tagline{color:var(--sub);margin-top:4px;font-size:15px}
   nav{display:flex;gap:18px;padding:10px 0 14px;font-size:14px;flex-wrap:wrap}
-  nav a{color:var(--text);text-decoration:none;opacity:.85}
+  nav a{color:var(--text);text-decoration:none;opacity:.85;padding:8px 2px}
   nav a:hover{opacity:1;text-decoration:underline}
   main{padding:28px 0 60px}
   h2{font-size:22px;margin:36px 0 6px;border-left:4px solid var(--accent);padding-left:10px}
@@ -53,9 +55,24 @@
   h1{font-size:24px;line-height:1.5;margin:0 0 14px}
   .backlink{font-size:14px;margin:0 0 16px}
   .relbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:20px}
+  a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(76,194,255,.3)}
+  a:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:4px}
+  h1,h2,h3{text-wrap:balance}
+  section[id]{scroll-margin-top:16px}
+  .deadline,.badge{font-variant-numeric:tabular-nums}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#111;font-weight:700;padding:10px 16px;z-index:10}
+  .skip:focus{left:0}
+  .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent2);text-decoration:underline}
+  .btn.disabled{background:var(--panel2);color:var(--sub);border:1px solid var(--line);cursor:default}
+  .btn.disabled:hover{filter:none}
+  .bannerbox{min-height:90px;display:flex;align-items:center;justify-content:center}
+  .relbox h2{font-size:16px;border:none;padding:0;margin:0 0 6px}
+  article h2{font-size:20px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へスキップ</a>
 <header>
   <div class="wrap">
     <div class="sitehead">
@@ -71,37 +88,37 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="backlink"><a href="../index.html#articles">← 記事一覧へ戻る</a></p>
   <article>
     <h1>無料でもらえる定番プラグイン10選（常時無料のフリーウェア）</h1>
         <p>期間限定の無料配布は「出会えたらラッキー」ですが、常時無料のフリーウェアなら今すぐそろえられます。有料製品に引けを取らない定番10本を、用途別に紹介します。いずれもメーカー公式サイトから入手できるもので、入手先でアカウント登録が必要な場合があります。対応OSや形式（VST3／AU／AAXなど）は公式ページで確認してください。</p>
-        <p><b>シンセサイザー</b></p>
+        <h2>シンセサイザー</h2>
         <ul>
         <li><b>Vital</b>（Matt Tytel）― ウェーブテーブルシンセの定番。波形を視覚的に確認しながら音作りできるのが強みで、無料版でもプリセットとウェーブテーブルが付属します。まず1本入れるならこれ。</li>
         <li><b>Surge XT</b>（Surge Synth Team）― オープンソースで開発が続く多機能シンセ。オシレーターもエフェクトも大量に内蔵し、プリセットも豊富。無料とは思えない完成度です。</li>
         <li><b>Zebralette 3</b>（u-he）― フラッグシップシンセ「Zebra」系のオシレーターを切り出したフリーウェア。1オシレーターながら波形を描いて作れるエディタが個性的で、音作りの入門にも向きます。</li>
         </ul>
-        <p><b>エフェクト</b></p>
+        <h2>エフェクト</h2>
         <ul>
         <li><b>Valhalla Supermassive</b>（Valhalla DSP）― 巨大な残響を作るリバーブ／ディレイ。有料リバーブで知られるメーカーの無料版で、アンビエントやシューゲイザー系の空間作りに定番です。</li>
         <li><b>TDR Nova</b>（Tokyo Dawn Labs）― ダイナミックEQの無料版。普通のEQとしても、特定の帯域だけを動きに合わせて抑える用途にも使える万能選手です。</li>
         <li><b>Kilohearts Essentials</b>（Kilohearts）― EQ、コンプ、リバーブ、ディレイ、Tape Stopなど、小粒なエフェクト30種以上がまとめて無料のバンドル。1つのメーカーで基本エフェクトを一通りそろえられます。</li>
         </ul>
-        <p><b>楽器ライブラリ／サンプラー</b></p>
+        <h2>楽器ライブラリ／サンプラー</h2>
         <ul>
         <li><b>LABS</b>（Spitfire Audio）― ピアノ、弦楽器、合唱などを収録した無料音源シリーズ。専用プレイヤーでそのまま鳴らせて、曲の雰囲気を一段上げるのに便利です。</li>
         <li><b>Decent Sampler</b>（Decent Samples）― 無料のサンプラープレイヤー。有志やメーカーが配布する無料ライブラリを読み込んで演奏できます。</li>
         <li><b>Ample Guitar M Lite II</b>（Ample Sound）― アコースティックギター音源の無料版。打ち込みギターの第一歩として定番です（ベース版の Ample Bass P Lite II もあります）。</li>
         </ul>
-        <p><b>バンドル</b></p>
+        <h2>バンドル</h2>
         <ul>
         <li><b>Komplete Start</b>（Native Instruments）― シンセ、サンプラー、エフェクトなどをまとめた無料の入門バンドル。メーカー公式の大型バンドルの入口として、まず全体像をつかむのに向きます。</li>
         </ul>
         <p>これらは「いつでも無料」なので、急ぐ必要はありません。期間限定無料の配布（当サイトのデータベース）と組み合わせると、期限に追われずに環境を育てられます。</p>
   </article>
   <div class="relbox">
-    <p style="margin:0"><b>関連</b>：<a href="../index.html#db">無料配布データベース（期限が近い順）</a>／<a href="../index.html#articles">記事一覧</a></p>
+    <h2>関連</h2><p style="margin:0"><a href="../index.html#db">無料配布データベース（期限が近い順）</a>／<a href="../index.html#articles">記事一覧</a></p>
   </div>
 </main>
 

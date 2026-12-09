@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f1115">
 <title>プラグインの「期間限定無料」と「無料トライアル」は何が違う？ 見分け方まとめ｜freeplugin.me</title>
 <meta name="description" content="「期間限定無料」と「無料トライアル（体験版）」の違いと、配布ページでの見分け方チェックリスト。">
 <style>
   :root{
+    color-scheme:dark;
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222c; --line:#2a2f3c;
     --text:#e8eaf0; --sub:#9aa3b2; --accent:#ffb020; --accent2:#4cc2ff;
     --danger:#ff5d5d; --ok:#3ddc84;
@@ -19,11 +21,11 @@
   header{border-bottom:1px solid var(--line);background:var(--panel)}
   .wrap{max-width:960px;margin:0 auto;padding:0 16px}
   .sitehead{padding:28px 0 20px}
-  .logo{font-size:30px;font-weight:800;letter-spacing:.5px}
+  .logo{margin:0;font-size:30px;font-weight:800;letter-spacing:.5px}
   .logo .me{color:var(--accent)}
   .tagline{color:var(--sub);margin-top:4px;font-size:15px}
   nav{display:flex;gap:18px;padding:10px 0 14px;font-size:14px;flex-wrap:wrap}
-  nav a{color:var(--text);text-decoration:none;opacity:.85}
+  nav a{color:var(--text);text-decoration:none;opacity:.85;padding:8px 2px}
   nav a:hover{opacity:1;text-decoration:underline}
   main{padding:28px 0 60px}
   h2{font-size:22px;margin:36px 0 6px;border-left:4px solid var(--accent);padding-left:10px}
@@ -53,9 +55,24 @@
   h1{font-size:24px;line-height:1.5;margin:0 0 14px}
   .backlink{font-size:14px;margin:0 0 16px}
   .relbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:20px}
+  a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(76,194,255,.3)}
+  a:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:4px}
+  h1,h2,h3{text-wrap:balance}
+  section[id]{scroll-margin-top:16px}
+  .deadline,.badge{font-variant-numeric:tabular-nums}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#111;font-weight:700;padding:10px 16px;z-index:10}
+  .skip:focus{left:0}
+  .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent2);text-decoration:underline}
+  .btn.disabled{background:var(--panel2);color:var(--sub);border:1px solid var(--line);cursor:default}
+  .btn.disabled:hover{filter:none}
+  .bannerbox{min-height:90px;display:flex;align-items:center;justify-content:center}
+  .relbox h2{font-size:16px;border:none;padding:0;margin:0 0 6px}
+  article h2{font-size:20px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へスキップ</a>
 <header>
   <div class="wrap">
     <div class="sitehead">
@@ -71,15 +88,18 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="backlink"><a href="../index.html#articles">← 記事一覧へ戻る</a></p>
   <article>
     <h1>プラグインの「期間限定無料」と「無料トライアル」は何が違う？ 見分け方まとめ</h1>
     <p>「無料」と書かれたプラグインを入れてみたら、14日で使えなくなった。DTMを始めたばかりの頃にありがちな失敗です。実は「無料」には性質の違うものが混ざっていて、ここを取り違えると期限切れや買い直しで損をします。このサイトが扱うのは、期間内に取得すれば恒久的に自分のものになる「期間限定無料」だけです。</p>
-    <p><b>期間限定無料（フリービー配布）</b>：配布期間中に $0 で購入（チェックアウト）したり、ライセンス発行を受けたりすると、そのライセンスが自分のアカウントに残り、期間終了後もずっと使えます。価格が一時的に0円になっているだけなので、入手後の扱いは「買った製品」と同じです。GForceの「Axxess」のような公式の $0 チェックアウト型が典型です。</p>
-    <p><b>無料トライアル（体験版）</b>：製品を試すためのもので、インストールした日から数えて7日・14日・30日などの期限が切れると使えなくなります。期限中も周期的にノイズが入ったり、保存や書き出しが制限されたりする「デモ版」もここに含まれます。気に入れば後で買う前提の仕組みで、入手しても自分のものにはなりません。</p>
-    <p><b>その他、混同しやすいもの</b>：常時無料の「フリーウェア」（VitalやSurge XTなど。期限自体がない）、週末だけ遊べるゲームでいう「無料週末」型（期間が過ぎればライセンスが消える）、「無料」と言いながら支払い情報の登録が必須で自動的に有料プランへ移行するもの。当サイトのデータベースでは、これらを期間限定無料とは区別して扱います。</p>
-    <p><b>見分け方チェックリスト</b></p>
+    <h2>期間限定無料（フリービー配布）</h2>
+    <p>配布期間中に $0 で購入（チェックアウト）したり、ライセンス発行を受けたりすると、そのライセンスが自分のアカウントに残り、期間終了後もずっと使えます。価格が一時的に0円になっているだけなので、入手後の扱いは「買った製品」と同じです。GForceの「Axxess」のような公式の $0 チェックアウト型が典型です。</p>
+    <h2>無料トライアル（体験版）</h2>
+    <p>製品を試すためのもので、インストールした日から数えて7日・14日・30日などの期限が切れると使えなくなります。期限中も周期的にノイズが入ったり、保存や書き出しが制限されたりする「デモ版」もここに含まれます。気に入れば後で買う前提の仕組みで、入手しても自分のものにはなりません。</p>
+    <h2>その他、混同しやすいもの</h2>
+    <p>常時無料の「フリーウェア」（VitalやSurge XTなど。期限自体がない）、週末だけ遊べるゲームでいう「無料週末」型（期間が過ぎればライセンスが消える）、「無料」と言いながら支払い情報の登録が必須で自動的に有料プランへ移行するもの。当サイトのデータベースでは、これらを期間限定無料とは区別して扱います。</p>
+    <h2>見分け方チェックリスト</h2>
     <ul>
       <li>入手方法が「$0 チェックアウト」「カートに入れて購入手続き」なら期間限定無料の可能性が高い</li>
       <li>入手後にメーカーやストアのアカウントへ「ライセンス／シリアル」が残るか。残るものが本物</li>
@@ -90,7 +110,7 @@
     <p>迷ったら「期間が終わった後も、自分のアカウントにライセンスが残るか」を基準にしてください。残るものだけを集めたのが、当サイトの無料配布データベースです。</p>
   </article>
   <div class="relbox">
-    <p style="margin:0"><b>関連</b>：<a href="../index.html#db">無料配布データベース（期限が近い順）</a>／<a href="../index.html#articles">記事一覧</a></p>
+    <h2>関連</h2><p style="margin:0"><a href="../index.html#db">無料配布データベース（期限が近い順）</a>／<a href="../index.html#articles">記事一覧</a></p>
   </div>
 </main>
 

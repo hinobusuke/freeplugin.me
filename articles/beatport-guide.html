@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f1115">
 <title>Beatportの使い方：DJ向け楽曲ダウンロードストア入門｜freeplugin.me</title>
 <meta name="description" content="DJ向け楽曲ダウンロードストア Beatport の買い方、探し方、レコードプールとの使い分け。（広告を含みます）">
 <style>
   :root{
+    color-scheme:dark;
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222c; --line:#2a2f3c;
     --text:#e8eaf0; --sub:#9aa3b2; --accent:#ffb020; --accent2:#4cc2ff;
     --danger:#ff5d5d; --ok:#3ddc84;
@@ -19,11 +21,11 @@
   header{border-bottom:1px solid var(--line);background:var(--panel)}
   .wrap{max-width:960px;margin:0 auto;padding:0 16px}
   .sitehead{padding:28px 0 20px}
-  .logo{font-size:30px;font-weight:800;letter-spacing:.5px}
+  .logo{margin:0;font-size:30px;font-weight:800;letter-spacing:.5px}
   .logo .me{color:var(--accent)}
   .tagline{color:var(--sub);margin-top:4px;font-size:15px}
   nav{display:flex;gap:18px;padding:10px 0 14px;font-size:14px;flex-wrap:wrap}
-  nav a{color:var(--text);text-decoration:none;opacity:.85}
+  nav a{color:var(--text);text-decoration:none;opacity:.85;padding:8px 2px}
   nav a:hover{opacity:1;text-decoration:underline}
   main{padding:28px 0 60px}
   h2{font-size:22px;margin:36px 0 6px;border-left:4px solid var(--accent);padding-left:10px}
@@ -53,9 +55,24 @@
   h1{font-size:24px;line-height:1.5;margin:0 0 14px}
   .backlink{font-size:14px;margin:0 0 16px}
   .relbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:20px}
+  a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(76,194,255,.3)}
+  a:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:4px}
+  h1,h2,h3{text-wrap:balance}
+  section[id]{scroll-margin-top:16px}
+  .deadline,.badge{font-variant-numeric:tabular-nums}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#111;font-weight:700;padding:10px 16px;z-index:10}
+  .skip:focus{left:0}
+  .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent2);text-decoration:underline}
+  .btn.disabled{background:var(--panel2);color:var(--sub);border:1px solid var(--line);cursor:default}
+  .btn.disabled:hover{filter:none}
+  .bannerbox{min-height:90px;display:flex;align-items:center;justify-content:center}
+  .relbox h2{font-size:16px;border:none;padding:0;margin:0 0 6px}
+  article h2{font-size:20px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へスキップ</a>
 <header>
   <div class="wrap">
     <div class="sitehead">
@@ -71,19 +88,23 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <p class="backlink"><a href="../index.html#articles">← 記事一覧へ戻る</a></p>
   <article>
     <h1>Beatportの使い方：DJ向け楽曲ダウンロードストア入門</h1>
     <p>Beatport は、DJがプレイ用の楽曲を1曲単位で購入するダウンロードストアです。ハウス、テクノ、ドラムンベースなど電子音楽の新譜が中心で、リリース直後の曲を DJ 用途の音質とメタデータ（BPMやキー表記）付きで入手できます。（本記事のストアへのリンクは広告・アフィリエイトリンクです）</p>
-    <p><b>買い物の流れ</b>：アカウントを作成し、曲をカートに入れて決済すると、購入した曲を自分のライブラリからダウンロードできます。形式は MP3 のほか、対応作品ではロスレス（WAV／AIFF）が選べる場合があり、価格は形式や曲によって変わります。クラブや配信で使う前提なら、購入前に形式と価格を必ず確認してください。</p>
-    <p><b>探し方のコツ</b>：ジャンル別チャート、レーベルページ、アーティストページをたどるのが基本です。「今フロアでかかっている曲」はチャート経由が早く、好きなアーティストの新譜はフォローしておくと見逃しません。試聴は各曲のページでできるので、ロングミックスの中の一部分だけを聞いて買う失敗を避けるため、展開までしっかり試聴するのがおすすめです。</p>
-    <p><b>ダウンロードストアとレコードプールの違い</b>：Beatport は「買った曲が自分のものになる」買い切り型です。月額で DJ 用エディットをまとめて入手するレコードプール型（DJcity など）とは性質が違うため、ピンポイントで欲しい原曲があるときは Beatport、現場用の素材を広く集めたいときはプール、と使い分けると無駄がありません。</p>
-    <p><b>セールとクーポン</b>：Beatport でもセールや割引コードの配布が定期的にあります。急ぎでない曲はウィッシュリスト（ホールド）に入れておき、セールのタイミングでまとめて買うと出費を抑えられます。</p>
+    <h2>買い物の流れ</h2>
+    <p>アカウントを作成し、曲をカートに入れて決済すると、購入した曲を自分のライブラリからダウンロードできます。形式は MP3 のほか、対応作品ではロスレス（WAV／AIFF）が選べる場合があり、価格は形式や曲によって変わります。クラブや配信で使う前提なら、購入前に形式と価格を必ず確認してください。</p>
+    <h2>探し方のコツ</h2>
+    <p>ジャンル別チャート、レーベルページ、アーティストページをたどるのが基本です。「今フロアでかかっている曲」はチャート経由が早く、好きなアーティストの新譜はフォローしておくと見逃しません。試聴は各曲のページでできるので、ロングミックスの中の一部分だけを聞いて買う失敗を避けるため、展開までしっかり試聴するのがおすすめです。</p>
+    <h2>ダウンロードストアとレコードプールの違い</h2>
+    <p>Beatport は「買った曲が自分のものになる」買い切り型です。月額で DJ 用エディットをまとめて入手するレコードプール型（DJcity など）とは性質が違うため、ピンポイントで欲しい原曲があるときは Beatport、現場用の素材を広く集めたいときはプール、と使い分けると無駄がありません。</p>
+    <h2>セールとクーポン</h2>
+    <p>Beatport でもセールや割引コードの配布が定期的にあります。急ぎでない曲はウィッシュリスト（ホールド）に入れておき、セールのタイミングでまとめて買うと出費を抑えられます。</p>
     <p>ストアはこちら（広告）：<a href="https://pluginboutique.postaffiliatepro.com/scripts/hfwq3c89wu2?a_aid=ssql7hpgvxyja&amp;desturl=https%3A%2F%2Fwww.beatport.com%2F&amp;a_cid=0be88686" target="_blank" rel="sponsored noopener">Beatport トップページ</a>。価格・形式・セール条件はリンク先の公式ページで最終確認してください。</p>
   </article>
   <div class="relbox">
-    <p style="margin:0"><b>関連</b>：<a href="../index.html#db">無料配布データベース（期限が近い順）</a>／<a href="../index.html#articles">記事一覧</a></p>
+    <h2>関連</h2><p style="margin:0"><a href="../index.html#db">無料配布データベース（期限が近い順）</a>／<a href="../index.html#articles">記事一覧</a></p>
   </div>
 </main>
 

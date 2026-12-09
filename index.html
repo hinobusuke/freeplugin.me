@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f1115">
+<link rel="preconnect" href="https://pluginboutique.postaffiliatepro.com">
 <title>freeplugin.me｜期間限定で「もらえる」DTMプラグイン速報</title>
 <meta name="description" content="期間限定で無料配布されているDTMプラグイン（入手すれば恒久所持できるもの）の速報と、期限が一目で分かるデータベース。">
 <style>
   :root{
+    color-scheme:dark;
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222c; --line:#2a2f3c;
     --text:#e8eaf0; --sub:#9aa3b2; --accent:#ffb020; --accent2:#4cc2ff;
     --danger:#ff5d5d; --ok:#3ddc84;
@@ -19,11 +22,11 @@
   header{border-bottom:1px solid var(--line);background:var(--panel)}
   .wrap{max-width:960px;margin:0 auto;padding:0 16px}
   .sitehead{padding:28px 0 20px}
-  .logo{font-size:30px;font-weight:800;letter-spacing:.5px}
+  .logo{margin:0;font-size:30px;font-weight:800;letter-spacing:.5px}
   .logo .me{color:var(--accent)}
   .tagline{color:var(--sub);margin-top:4px;font-size:15px}
   nav{display:flex;gap:18px;padding:10px 0 14px;font-size:14px;flex-wrap:wrap}
-  nav a{color:var(--text);text-decoration:none;opacity:.85}
+  nav a{color:var(--text);text-decoration:none;opacity:.85;padding:8px 2px}
   nav a:hover{opacity:1;text-decoration:underline}
   main{padding:28px 0 60px}
   h2{font-size:22px;margin:36px 0 6px;border-left:4px solid var(--accent);padding-left:10px}
@@ -49,13 +52,28 @@
   .coming li{margin:4px 0}
   footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:24px 0 40px}
   .updated{font-size:13px;color:var(--sub)}
+  a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(76,194,255,.3)}
+  a:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:4px}
+  h1,h2,h3{text-wrap:balance}
+  section[id]{scroll-margin-top:16px}
+  .deadline,.badge{font-variant-numeric:tabular-nums}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#111;font-weight:700;padding:10px 16px;z-index:10}
+  .skip:focus{left:0}
+  .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent2);text-decoration:underline}
+  .btn.disabled{background:var(--panel2);color:var(--sub);border:1px solid var(--line);cursor:default}
+  .btn.disabled:hover{filter:none}
+  .bannerbox{min-height:90px;display:flex;align-items:center;justify-content:center}
+  .relbox h2{font-size:16px;border:none;padding:0;margin:0 0 6px}
+  article h2{font-size:20px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へスキップ</a>
 <header>
   <div class="wrap">
     <div class="sitehead">
-      <div class="logo">freeplugin<span class="me">.me</span></div>
+      <h1 class="logo">freeplugin<span class="me">.me</span></h1>
       <p class="tagline">期間限定で「もらえる」DTMプラグインの速報と期限データベース。入手すれば恒久所持できるものだけを集めます。</p>
     </div>
     <nav>
@@ -67,17 +85,17 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <section id="db">
     <h2>無料配布データベース（期限が近い順）</h2>
-    <p class="lead">現在、期間限定で無料入手できるプラグインの一覧です。無料トライアルや無料週末は含みません。<span class="updated">最終更新：2026-11-21</span></p>
+    <p class="lead">期間限定で無料入手できるプラグインの一覧です。無料トライアルや無料週末は含みません。終了した配布は「配布終了」と表示します。<span class="updated">最終更新：2026-12-09</span></p>
     <div class="grid" id="dbGrid"></div>
     <p class="note">※ 価格・期限は配布元の公式ページで最終確認してください。入手には配布元のアカウント登録や $0 チェックアウトが必要な場合があります。</p>
   </section>
 
   <section id="pb">
     <h2>Plugin Boutiqueのセール（広告）</h2>
-    <p class="lead">プラグイン専門ストア Plugin Boutique では現在ブラックフライデーセールが開催中で、購入すると無料ギフトが選べるキャンペーンも行われています（2026年11月19日確認）。下のリンクはアフィリエイトリンク（広告）です。リンク経由で購入が発生すると運営者に紹介料が入りますが、購入価格は通常と変わりません。</p>
+    <p class="lead">プラグイン専門ストア Plugin Boutique ではメーカーごとのセールが常時入れ替わり、90%を超える値引きも出ています（2026年12月9日確認）。購入特典の無料ギフトが用意される時期もあるため、会計前にカートの特典選択も確認してください。下のリンクはアフィリエイトリンク（広告）です。リンク経由で購入が発生すると運営者に紹介料が入りますが、購入価格は通常と変わりません。</p>
     <div class="card">
       <h3>Plugin Boutique セール会場</h3>
       <p class="maker">Plugin Boutique（Beatport Group）</p>
@@ -88,7 +106,7 @@
       </div>
       <a class="btn" href="https://www.pluginboutique.com/deals?a_aid=ssql7hpgvxyja&amp;a_cid=1461e21b" target="_blank" rel="sponsored noopener">セール会場を見る</a>
       <a class="btn" href="https://www.pluginboutique.com/?a_aid=ssql7hpgvxyja&amp;a_cid=1461e21b" target="_blank" rel="sponsored noopener" style="background:var(--panel2);color:var(--text);border:1px solid var(--line)">トップページへ</a>
-      <div style="margin-top:16px;text-align:center">
+      <div class="bannerbox" style="margin-top:16px">
         <script type="text/javascript" src="https://pluginboutique.postaffiliatepro.com/scripts/hfwq3b89wu2?a_aid=ssql7hpgvxyja&a_bid=1bb877cd"></script>
       </div>
       <p class="note">※ バナーは Plugin Boutique 公式アフィリエイトプログラムの汎用バナーです。セール内容・価格・期限はリンク先の公式ページで最終確認してください。</p>
@@ -100,55 +118,55 @@
     <div class="grid">
     <div class="card">
       <div class="badges"><span class="badge">速報（終了）</span></div>
-      <h3 style="margin-top:2px"><a href="articles/black-salt-low-control.html" style="color:var(--text);text-decoration:none">Black Salt Audio「Low Control」が11月12日まで無料（通常 $79）</a></h3>
+      <h3><a href="articles/black-salt-low-control.html">Black Salt Audio「Low Control」が11月12日まで無料（通常 $79）</a></h3>
       <p>Black Salt Audioの低域処理プラグイン「Low Control」の期間限定無料配布の速報（通常 $79）。</p>
       <a class="btn" href="articles/black-salt-low-control.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">速報（終了）</span></div>
-      <h3 style="margin-top:2px"><a href="articles/ujam-detunicorn.html" style="color:var(--text);text-decoration:none">UJAM「DETUNICORN」が666時間限定で無料配布中</a></h3>
+      <h3><a href="articles/ujam-detunicorn.html">UJAM「DETUNICORN」が666時間限定で無料配布（終了）</a></h3>
       <p>UJAMのハイパーソウシンセ「DETUNICORN」の666時間限定無料配布の速報。</p>
       <a class="btn" href="articles/ujam-detunicorn.html">記事を読む</a>
     </div>
     <div class="card">
-      <div class="badges"><span class="badge">速報</span></div>
-      <h3 style="margin-top:2px"><a href="articles/gforce-free.html" style="color:var(--text);text-decoration:none">GForce「Axxess」「M-Tron Select 2」が12月1日まで無料配布中</a></h3>
+      <div class="badges"><span class="badge">速報（終了）</span></div>
+      <h3><a href="articles/gforce-free.html">GForce「Axxess」「M-Tron Select 2」が12月1日まで無料（終了）</a></h3>
       <p>GForce Software「Axxess」「M-Tron Select 2」の12月1日までの無料配布の速報。</p>
       <a class="btn" href="articles/gforce-free.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">ガイド</span></div>
-      <h3 style="margin-top:2px"><a href="articles/free-vs-trial.html" style="color:var(--text);text-decoration:none">プラグインの「期間限定無料」と「無料トライアル」は何が違う？ 見分け方まとめ</a></h3>
+      <h3><a href="articles/free-vs-trial.html">プラグインの「期間限定無料」と「無料トライアル」は何が違う？ 見分け方まとめ</a></h3>
       <p>「期間限定無料」と「無料トライアル（体験版）」の違いと、配布ページでの見分け方チェックリスト。</p>
       <a class="btn" href="articles/free-vs-trial.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">ガイド</span></div>
-      <h3 style="margin-top:2px"><a href="articles/classic-free-10.html" style="color:var(--text);text-decoration:none">無料でもらえる定番プラグイン10選（常時無料のフリーウェア）</a></h3>
+      <h3><a href="articles/classic-free-10.html">無料でもらえる定番プラグイン10選（常時無料のフリーウェア）</a></h3>
       <p>Vital、Surge XT、Valhalla Supermassiveなど、常時無料の定番プラグイン10本を用途別に紹介。</p>
       <a class="btn" href="articles/classic-free-10.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">ガイド</span></div>
-      <h3 style="margin-top:2px"><a href="articles/plugin-boutique-guide.html" style="color:var(--text);text-decoration:none">Plugin Boutiqueの使い方と、買い物で損しないための基礎知識</a></h3>
+      <h3><a href="articles/plugin-boutique-guide.html">Plugin Boutiqueの使い方と、買い物で損しないための基礎知識</a></h3>
       <p>無料ギフト、Virtual Cash、セールの型など、Plugin Boutiqueで損しないための基礎知識。（広告を含みます）</p>
       <a class="btn" href="articles/plugin-boutique-guide.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">ガイド</span></div>
-      <h3 style="margin-top:2px"><a href="articles/find-free-plugins.html" style="color:var(--text);text-decoration:none">DTM無料プラグインの探し方：情報源と注意点（詐欺的サイトの見分け方）</a></h3>
+      <h3><a href="articles/find-free-plugins.html">DTM無料プラグインの探し方：情報源と注意点（詐欺的サイトの見分け方）</a></h3>
       <p>無料配布の情報源の巡り方と、偽サイト・海賊版・自動課金など詐欺的サイトの見分け方。</p>
       <a class="btn" href="articles/find-free-plugins.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">ガイド</span></div>
-      <h3 style="margin-top:2px"><a href="articles/beatport-guide.html" style="color:var(--text);text-decoration:none">Beatportの使い方：DJ向け楽曲ダウンロードストア入門</a></h3>
+      <h3><a href="articles/beatport-guide.html">Beatportの使い方：DJ向け楽曲ダウンロードストア入門</a></h3>
       <p>DJ向け楽曲ダウンロードストア Beatport の買い方、探し方、レコードプールとの使い分け。（広告を含みます）</p>
       <a class="btn" href="articles/beatport-guide.html">記事を読む</a>
     </div>
     <div class="card">
       <div class="badges"><span class="badge">ガイド</span></div>
-      <h3 style="margin-top:2px"><a href="articles/djcity-guide.html" style="color:var(--text);text-decoration:none">DJcityとは：レコードプールの仕組みと向いている人</a></h3>
+      <h3><a href="articles/djcity-guide.html">DJcityとは：レコードプールの仕組みと向いている人</a></h3>
       <p>月額制レコードプール DJcity の仕組み、料金の目安、向いている人・向いていない人。（広告を含みます）</p>
       <a class="btn" href="articles/djcity-guide.html">記事を読む</a>
     </div>
@@ -219,11 +237,15 @@
 
   const grid = document.getElementById("dbGrid");
   const now = new Date();
+  if (!items.length) {
+    grid.innerHTML = '<p class="lead">現在、配布中の期間限定無料はありません。</p>';
+  }
   items
     .slice()
     .sort((a, b) => new Date(a.deadline) - new Date(b.deadline))
     .forEach(it => {
       const days = Math.ceil((new Date(it.deadline) - now) / 86400000);
+      const expired = days < 0;
       const remain = days > 0 ? `あと ${days} 日` : (days === 0 ? "本日期限" : "終了");
       const card = document.createElement("div");
       card.className = "card";
@@ -232,11 +254,11 @@
         <p class="maker">${it.maker}</p>
         <p>${it.desc}</p>
         <div class="badges">
-          <span class="badge free">期間限定無料・恒久所持可</span>
+          ${expired ? '<span class="badge">配布終了</span>' : '<span class="badge free">期間限定無料・恒久所持可</span>'}
           ${it.formats.map(f => `<span class="badge">${f}</span>`).join("")}
         </div>
-        <p class="deadline">期限：<b>${it.deadlineLabel}</b>（<span class="remain">${remain}</span>）</p>
-        <a class="btn" href="${it.url}" target="_blank" rel="noopener">公式サイトで入手する</a>
+        <p class="deadline">期限：<b><time datetime="${it.deadline}">${it.deadlineLabel}</time></b>（<span class="remain">${remain}</span>）</p>
+        ${expired ? '<span class="btn disabled" aria-disabled="true">配布終了</span>' : `<a class="btn" href="${it.url}" target="_blank" rel="noopener">公式サイトで入手する</a>`}
       `;
       grid.appendChild(card);
     });
