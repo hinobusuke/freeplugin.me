@@ -1,0 +1,22 @@
+# freeplugin.me
+
+> 期間限定で無料配布されているDTMプラグイン（入手すれば恒久所持できるもの）の速報と、期限が一目で分かるデータベース。無料トライアルや無料週末は含まない。
+
+## トップページ
+
+- [freeplugin.me](https://freeplugin.me/): 無料配布データベース（期限が近い順）とPlugin Boutiqueセール情報、記事一覧
+
+## 速報記事
+
+- [Black Salt Audio「Low Control」が11月12日まで無料（通常 $79）](https://freeplugin.me/articles/black-salt-low-control)
+- [UJAM「DETUNICORN」が666時間限定で無料配布（終了）](https://freeplugin.me/articles/ujam-detunicorn)
+- [GForce「Axxess」「M-Tron Select 2」が12月1日まで無料（終了）](https://freeplugin.me/articles/gforce-free)
+
+## ガイド記事
+
+- [プラグインの「期間限定無料」と「無料トライアル」は何が違う？ 見分け方まとめ](https://freeplugin.me/articles/free-vs-trial)
+- [無料でもらえる定番プラグイン10選（常時無料のフリーウェア）](https://freeplugin.me/articles/classic-free-10)
+- [Plugin Boutiqueの使い方と、買い物で損しないための基礎知識](https://freeplugin.me/articles/plugin-boutique-guide)
+- [DTM無料プラグインの探し方：情報源と注意点（詐欺的サイトの見分け方）](https://freeplugin.me/articles/find-free-plugins)
+- [Beatportの使い方：DJ向け楽曲ダウンロードストア入門](https://freeplugin.me/articles/beatport-guide)
+- [DJcityとは：レコードプールの仕組みと向いている人](https://freeplugin.me/articles/djcity-guide)
