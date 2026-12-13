@@ -91,7 +91,43 @@
   <section id="db">
     <h2>無料配布データベース（期限が近い順）</h2>
     <p class="lead">期間限定で無料入手できるプラグインの一覧です。無料トライアルや無料週末は含みません。終了した配布は「配布終了」と表示します。<span class="updated">最終更新：2026-12-09</span></p>
-    <div class="grid" id="dbGrid"></div>
+    <!-- 無料配布データ（期限昇順、静的HTML。CLS対策でJS描画から移行 2026-12-13）。
+         配布中のものは badge free「期間限定無料・恒久所持可」＋公式リンクボタン、
+         終了したものは badge「配布終了」＋無効ボタンに書き換える。 -->
+    <div class="grid" id="dbGrid">
+      <div class="card">
+        <h3>Low Control</h3>
+        <p class="maker">Black Salt Audio</p>
+        <p>ローエンド（低域）を整えるためのプラグイン。通常価格 $79。公式ページで氏名・メールアドレスを登録すると入手できます（ニュースレター登録あり）。</p>
+        <div class="badges"><span class="badge">配布終了</span></div>
+        <p class="deadline">期限：<b><time datetime="2026-11-12T23:59:59+09:00">2026年11月12日まで</time></b>（<span class="remain">終了</span>）</p>
+        <span class="btn disabled" aria-disabled="true">配布終了</span>
+      </div>
+      <div class="card">
+        <h3>DETUNICORN</h3>
+        <p class="maker">UJAM</p>
+        <p>ハイパーソウシンセ。2026年10月21日発売の「666時間限定」無料配布で、期間内にダウンロードとアクティベートをすれば恒久利用できます。終了日時は情報源で表記が分かれるため、公式ページで最終確認してください。</p>
+        <div class="badges"><span class="badge">配布終了</span></div>
+        <p class="deadline">期限：<b><time datetime="2026-11-17T23:59:59+09:00">2026年11月17〜18日頃まで（公式要確認）</time></b>（<span class="remain">終了</span>）</p>
+        <span class="btn disabled" aria-disabled="true">配布終了</span>
+      </div>
+      <div class="card">
+        <h3>Axxess</h3>
+        <p class="maker">GForce Software</p>
+        <p>GForceのシンセサイザー。公式サイトで $0 チェックアウトすると恒久ライセンスになります。</p>
+        <div class="badges"><span class="badge">配布終了</span><span class="badge">VST</span><span class="badge">VST3</span><span class="badge">AU</span><span class="badge">AAX</span><span class="badge">スタンドアロン</span></div>
+        <p class="deadline">期限：<b><time datetime="2026-12-01T23:59:59+09:00">2026年12月1日まで</time></b>（<span class="remain">終了</span>）</p>
+        <span class="btn disabled" aria-disabled="true">配布終了</span>
+      </div>
+      <div class="card">
+        <h3>M-Tron Select 2</h3>
+        <p class="maker">GForce Software</p>
+        <p>メロトロン系音源「M-Tron」シリーズのセレクト版。Axxess と同じく期間限定の無料配布です。</p>
+        <div class="badges"><span class="badge">配布終了</span><span class="badge">VST</span><span class="badge">VST3</span><span class="badge">AU</span><span class="badge">AAX</span><span class="badge">スタンドアロン</span></div>
+        <p class="deadline">期限：<b><time datetime="2026-12-01T23:59:59+09:00">2026年12月1日まで</time></b>（<span class="remain">終了</span>）</p>
+        <span class="btn disabled" aria-disabled="true">配布終了</span>
+      </div>
+    </div>
     <p class="note">※ 価格・期限は配布元の公式ページで最終確認してください。入手には配布元のアカウント登録や $0 チェックアウトが必要な場合があります。</p>
   </section>
 
@@ -196,74 +232,5 @@
   </div>
 </footer>
 
-<script>
-  // 無料配布データ（期限昇順）。ポイの見張り結果から更新する。
-  const items = [
-    {
-      name: "Low Control",
-      maker: "Black Salt Audio",
-      desc: "ローエンド（低域）を整えるためのプラグイン。通常価格 $79。公式ページで氏名・メールアドレスを登録すると入手できます（ニュースレター登録あり）。",
-      deadline: "2026-11-12T23:59:59+09:00",
-      deadlineLabel: "2026年11月12日まで",
-      formats: [],
-      url: "https://blacksaltaudio.com/free"
-    },
-    {
-      name: "DETUNICORN",
-      maker: "UJAM",
-      desc: "ハイパーソウシンセ。2026年10月21日発売の「666時間限定」無料配布で、期間内にダウンロードとアクティベートをすれば恒久利用できます。終了日時は情報源で表記が分かれるため、公式ページで最終確認してください。",
-      deadline: "2026-11-17T23:59:59+09:00",
-      deadlineLabel: "2026年11月17〜18日頃まで（公式要確認）",
-      formats: [],
-      url: "https://www.ujam.com/blog/detunicorn-is-here-get-a-free-hypersaw-synth-plugin-for-limited-time-only/"
-    },
-    {
-      name: "Axxess",
-      maker: "GForce Software",
-      desc: "GForceのシンセサイザー。公式サイトで $0 チェックアウトすると恒久ライセンスになります。",
-      deadline: "2026-12-01T23:59:59+09:00",
-      deadlineLabel: "2026年12月1日まで",
-      formats: ["VST", "VST3", "AU", "AAX", "スタンドアロン"],
-      url: "https://www.gforcesoftware.com/"
-    },
-    {
-      name: "M-Tron Select 2",
-      maker: "GForce Software",
-      desc: "メロトロン系音源「M-Tron」シリーズのセレクト版。Axxess と同じく期間限定の無料配布です。",
-      deadline: "2026-12-01T23:59:59+09:00",
-      deadlineLabel: "2026年12月1日まで",
-      formats: ["VST", "VST3", "AU", "AAX", "スタンドアロン"],
-      url: "https://www.gforcesoftware.com/"
-    }
-  ];
-
-  const grid = document.getElementById("dbGrid");
-  const now = new Date();
-  if (!items.length) {
-    grid.innerHTML = '<p class="lead">現在、配布中の期間限定無料はありません。</p>';
-  }
-  items
-    .slice()
-    .sort((a, b) => new Date(a.deadline) - new Date(b.deadline))
-    .forEach(it => {
-      const days = Math.ceil((new Date(it.deadline) - now) / 86400000);
-      const expired = days < 0;
-      const remain = days > 0 ? `あと ${days} 日` : (days === 0 ? "本日期限" : "終了");
-      const card = document.createElement("div");
-      card.className = "card";
-      card.innerHTML = `
-        <h3>${it.name}</h3>
-        <p class="maker">${it.maker}</p>
-        <p>${it.desc}</p>
-        <div class="badges">
-          ${expired ? '<span class="badge">配布終了</span>' : '<span class="badge free">期間限定無料・恒久所持可</span>'}
-          ${it.formats.map(f => `<span class="badge">${f}</span>`).join("")}
-        </div>
-        <p class="deadline">期限：<b><time datetime="${it.deadline}">${it.deadlineLabel}</time></b>（<span class="remain">${remain}</span>）</p>
-        ${expired ? '<span class="btn disabled" aria-disabled="true">配布終了</span>' : `<a class="btn" href="${it.url}" target="_blank" rel="noopener">公式サイトで入手する</a>`}
-      `;
-      grid.appendChild(card);
-    });
-</script>
 </body>
 </html>
